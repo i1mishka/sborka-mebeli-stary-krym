@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://i1mishka.github.io/sborka-mebeli-stary-krym/sitemap.xml
